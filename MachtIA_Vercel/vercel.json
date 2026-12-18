@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/api.php", "destination": "/api/machtia" }
+  ]
+}

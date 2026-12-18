@@ -1,0 +1,10 @@
+MachtIA para Vercel
+====================
+- index.html y las imágenes: la página.
+- api/machtia.js: el servidor (cuentas, avances, grupos escolares).
+- vercel.json: hace que la página siga llamando a "api.php" aunque ahora el servidor sea api/machtia.js.
+
+La base de datos es Upstash Redis, que se conecta desde la pestaña Storage de tu proyecto en Vercel.
+Después de conectarla hay que hacer Redeploy una vez.
+Prueba: https://TU-PROYECTO.vercel.app/api.php?action=ping  →  {"ok":true,"prototipo":true}
+Si la base no está conectada, la página igual funciona, pero guarda las cuentas solo en cada navegador.
